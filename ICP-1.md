@@ -1,4 +1,4 @@
-# ## ICP 1
+# ICP 1
 
 ### Differences between Python 2 and Python 3
 * Division Operator: In python 2 it returns the integer value in some cases which is a error but it changed to float value in python 3.
