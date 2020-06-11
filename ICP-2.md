@@ -1,3 +1,7 @@
+Name: Sarath Manikonda
+Class ID: 26
+Student ID: 16300644
+
 # ICP 2
 
 ### Convertion of Lbs to Kgs:
