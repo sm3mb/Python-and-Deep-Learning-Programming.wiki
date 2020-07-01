@@ -2,6 +2,8 @@
 ### Class ID: 26
 ## Python ICP 7
 
+### Video Link : https://youtu.be/BHEStWaOGZE
+
 ### SVM and see how accuracy changes
 ### Change the tfidf vectorizer to use bigram and see how the accuracy changes 
 * TfidfVectorizer(ngram_range=(1,2))
