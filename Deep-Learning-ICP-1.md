@@ -26,8 +26,8 @@
 ![](https://github.com/sm3mb/Python-and-Deep-Learning-Programming/blob/master/DL%20ICP%201/screenshots/output2.JPG)
 
 * Normalize the data before feeding the data to the model and check how the normalization change your accuracy.
- ** from sklearn.preprocessing import StandardScaler
- **sc = StandardScaler()
+  * from sklearn.preprocessing import StandardScaler
+  * sc = StandardScaler()
 
 ![](https://github.com/sm3mb/Python-and-Deep-Learning-Programming/blob/master/DL%20ICP%201/screenshots/code3_1.JPG)
 
