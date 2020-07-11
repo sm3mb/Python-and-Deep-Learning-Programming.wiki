@@ -1,5 +1,5 @@
-###Name: Sarath Manikonda
-###Class Id: 16300644
+### Name: Sarath Manikonda
+### Class Id: 16300644
 ## Deep Learning ICP 2
 
 ### 1.	Using the history object in the source code, plot the loss and accuracy for both training data and validation data. 
